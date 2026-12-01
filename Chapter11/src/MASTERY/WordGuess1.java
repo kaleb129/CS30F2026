@@ -110,3 +110,32 @@ public class WordGuess1 {
         input.close();
     }
 }
+
+// SCREEN DUMP
+
+/**
+WordGuess game.
+
+-----
+
+Enter a letter (! to guess entire word): r
+----R
+
+Enter a letter (! to guess entire word): w
+W---R
+
+Enter a letter (! to guess entire word): a
+WA--R
+
+Enter a letter (! to guess entire word): t
+WAT-R
+
+Enter a letter (! to guess entire word): !
+WAT-R
+
+What is your guess? 
+water
+You won!
+The secret word is WATER
+You made 5 guesses.
+**/
