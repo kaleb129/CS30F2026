@@ -10,11 +10,11 @@ public class WordGuess1 {
         
         //Create a File object with the name of your file as the parameter
         File textFile = new File("C:\\Users\\49052003\\git\\CS30F2026\\Chapter11\\src\\MASTERY\\words.txt");
-        // Declare a FileReader object
+        //Declare a FileReader object
         FileReader in;
-        // Declare a BufferedReader object
+        //Declare a BufferedReader object
         BufferedReader readFile;
-        // Create a random number object
+        //Create a random number object
         Random rand = new Random();
         
         int numWords, wordToGuess;
@@ -25,26 +25,26 @@ public class WordGuess1 {
 
         /* select secret word */
         try {
-            // Initialize the FileReader object with the File object
+            //Initialize the FileReader object with the File object
             in = new FileReader(textFile);
-            // Initialize the BufferedReader object with the FileReader as a parameter
+            //Initialize the BufferedReader object with the FileReader as a parameter
             readFile = new BufferedReader(in);
             
-            // Get the number of words in the file using readFile
+            //Get the number of words in the file using readFile
             numWords = Integer.parseInt(readFile.readLine());
             
-            // Update wordToGuess using the random object and number of words read plus one
+            //Update wordToGuess using the random object and number of words read plus one
             wordToGuess = rand.nextInt(numWords) + 1;
             
-            // Iterate through the wordToGuess slots
+            //Iterate through the wordToGuess slots
             for (int i = 0; i < wordToGuess; i++) {
-                // Update the secret word from the lines read from the file
+                //Update the secret word from the lines read from the file
                 secretWord = readFile.readLine();
             }
             
-            // Close your BufferedReader object
+            //Close your BufferedReader object
             readFile.close();
-            // Close your FileReader object
+            //Close your FileReader object
             in.close();
             
         } catch (FileNotFoundException e) {
@@ -58,17 +58,17 @@ public class WordGuess1 {
         /* begin the game */
         System.out.println("WordGuess game.\n");
         
-        // Iterate through the secret word, and update wordSoFar to represent dashes
+        //Iterate through the secret word, and update wordSoFar to represent dashes
         for (int i = 0; i < secretWord.length(); i++) {
             wordSoFar += "-"; // wordSoFar as dashes
         }
-        // Output the word so far using dashes
+        //Output the word so far using dashes
         System.out.println(wordSoFar + "\n");
 
         /* allow player to make guesses */
         Scanner input = new Scanner(System.in);
         do {
-            // Prompt for a letter
+            //Prompt for a letter
             System.out.print("Enter a letter (" + FLAG + " to guess entire word): ");
             letterGuess = input.nextLine();
             letterGuess = letterGuess.toUpperCase();
