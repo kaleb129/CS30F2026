@@ -7,8 +7,10 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.util.Scanner;
 
-public class CountVowels {
-    public static void main(String[] args) {
+public class CountVowels 
+{
+    public static void main(String[] args) 
+    {
         File textFile;
         FileReader in;
         BufferedReader readFile;
@@ -23,7 +25,8 @@ public class CountVowels {
         input.close();
 
         /* count the vowels in the file */
-        try {
+        try 
+        {
             //new File object required
             textFile = new File(fileName);
             //new File reader object required
@@ -32,12 +35,14 @@ public class CountVowels {
             readFile = new BufferedReader(in);
 
             //read the lines from the file
-            while ((lineInFile = readFile.readLine()) != null) {
+            while ((lineInFile = readFile.readLine()) != null) 
+            {
                 //as lines are read convert them to lower case
                 lowercaseText = lineInFile.toLowerCase();
 
                 //iterate through the lower case text
-                for (int i = 0; i < lowercaseText.length(); i++) {
+                for (int i = 0; i < lowercaseText.length(); i++) 
+                {
                     //using the String class
                     letter = lowercaseText.substring(i, i + 1);
 
@@ -58,10 +63,12 @@ public class CountVowels {
             //close FileReader object
             in.close();
 
-        } catch (FileNotFoundException e) {
+        } catch (FileNotFoundException e) 
+        {
             System.out.println("File does not exist or could not be found.");
             System.err.println("FileNotFoundException: " + e.getMessage());
-        } catch (IOException e) {
+        } catch (IOException e) 
+        {
             System.out.println("Problem reading file.");
             System.err.println("IOException: " + e.getMessage());
         }
