@@ -8,7 +8,7 @@ public class WordGuess1 {
     public static void main(String[] args) {
         final String FLAG = "!";
         
-        // Create a File object with the name of your file as the parameter
+        //Create a File object with the name of your file as the parameter
         File textFile = new File("C:\\Users\\49052003\\git\\CS30F2026\\Chapter11\\src\\MASTERY\\words.txt");
         // Declare a FileReader object
         FileReader in;
@@ -30,7 +30,7 @@ public class WordGuess1 {
             // Initialize the BufferedReader object with the FileReader as a parameter
             readFile = new BufferedReader(in);
             
-            // Get the number of words in the file using readFile (assumes 1st line is the count)
+            // Get the number of words in the file using readFile
             numWords = Integer.parseInt(readFile.readLine());
             
             // Update wordToGuess using the random object and number of words read plus one
