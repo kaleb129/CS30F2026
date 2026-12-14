@@ -16,6 +16,8 @@ public class CountVowels
         BufferedReader readFile;
         String fileName;
         String lineInFile, lowercaseText, letter;
+        
+       
         int vowelTotal = 0;
 
         /* prompt the user for the name of the file */
