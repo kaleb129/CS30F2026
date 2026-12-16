@@ -22,7 +22,7 @@ public class University
 	public static void main(String[] args) 
 	{
 		Faculty emp1 = new Faculty("Kaleb", "Nieboer", 78000, "Science");
-		Staff emp2 = new Staff("Taj", "Sood", 30.0, "Arts");
+		Staff emp2 = new Staff("Taj", "Sood", 30.0, "Cafe");
 		
 		Scanner input = new Scanner(System.in);
 		
@@ -54,7 +54,7 @@ public class University
 				}
 				else if(action.equalsIgnoreCase("P"));
 				{
-					System.out.println("Enter the hours for" +" Science OR pay period for Arts ");
+					System.out.println("Enter the hours for" +" Science OR pay period for Cafe Worker ");
 					
 					payArg = input.nextDouble();
 					
@@ -71,4 +71,20 @@ public class University
 	}
 
 }
+/* (E)mployee \ (P)ay \ (q)uit
+Enter choice: 
+E
+Enter employee number (1 or 2)
+1
+Kaleb Nieboer, Department of Science Salary: 78000.0
+Enter the hours for Science OR pay period for Arts 
+100
+Kaleb Nieboer, Department of Science Salary: 78000.0
+$150,000.00
+
+ * 
+ */
+
+
+
 

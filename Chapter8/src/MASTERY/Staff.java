@@ -30,7 +30,7 @@ public class Staff extends UEmployee
 	}
 	public String toString()
 	{
-		return(super.toString() + ", Department of Arts" + "Pay Rate: " + hourlyPayRate);
+		return(super.toString() + ", Cafe Barista" + "Pay Rate: " + hourlyPayRate);
 	}
 }
 
